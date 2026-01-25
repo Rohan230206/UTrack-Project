@@ -260,7 +260,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <a href="https://github.com/PATTASWAMY-VISHWAK-YASASHREE/UTrack/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=PATTASWAMY-VISHWAK-YASASHREE/UTrack" />
-  <img src="https://contrib.rocks/image?repo=Rohan230206/UTrack" />
+</a>
+<a href="https://github.com/PATTASWAMY-VISHWAK-YASASHREE/UTrack/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Rohan230206/UTrack-Project" />
 </a>
 
 ## 📞 Support
